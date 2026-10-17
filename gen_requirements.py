@@ -49,7 +49,7 @@ import os
 import re
 import sys
 import textwrap
-import typing
+#import typing
 
 RequirementsByPieceType = typing.List[
     typing.Tuple[str, typing.Tuple[str, typing.List[str]]]
